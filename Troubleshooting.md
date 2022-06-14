@@ -12,3 +12,6 @@ Use the "Software" video renderer. If you are using the "Software" video rendere
 
 ## Boot BIOS takes me to the PS2 dashboard
 Use the correct SCPH-50000 BIOS. Ensure that "Hard Disk Drive" is enabled in Config > Network and HDD Settings. Ensure that "No disc" is selected under the CDVD menu.
+
+## Boot sequence is slow
+Press F4 to toggle the frame limit, or press tab to toggle the turbo mode. Press same key again to go back to normal speed.
