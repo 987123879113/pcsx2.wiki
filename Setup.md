@@ -6,7 +6,7 @@ Follow these instructions to the letter and you should be able to get Python 2 g
 Windows: https://nightly.link/987123879113/pcsx2/workflows/windows-workflow/master?status=completed
 Linux: https://nightly.link/987123879113/pcsx2/workflows/linux-workflow/master?status=completed
 
-- Place the SCPH-50000 BIOS in the `bios` folder. **You must use SCPH-50000 BIOS**. The exact file used on real hardware has the SHA-1 hash of `0ea98a25a32145dda514de2f0d4bfbbd806bd00c` and can be found in MAME's `ps2.zip` ROMs under the filename `ps2-0190j-20030822.bin`. If you use any other BIOS files then you will potentially run into issues and is not a supported configuration for this fork.
+- Place the SCPH-50000 BIOS in the `bios` folder. **You must use SCPH-50000 BIOS**. The exact file used on real hardware can be found in MAME's `ps2.zip` ROMs under the filename `ps2-0190j-20030822.bin` (SHA-1: `0ea98a25a32145dda514de2f0d4bfbbd806bd00c`). If you use any other BIOS files then you will potentially run into issues and is not a supported configuration for this fork.
 
 - Place `civ.bin` (SHA-1: `5354987f01d9d5e1390ef9946342d1ecad6211b1`), `cks.bin` (SHA-1: `a793f867b0325e67982ba8e53f659480c1f512bb`), `eks.bin` (SHA-1: `5a3a3ac6f03cf100ef6e8bc92d22e91ec14e27cf`), `kek.bin` (SHA-1: `77227dbaaea1042f5972e65a56d2234024e8eff8`) into `bios` folder. You are responsible for acquiring these files on your own. Information about the keys can be found over at the PS2 Dev Wiki.
 
