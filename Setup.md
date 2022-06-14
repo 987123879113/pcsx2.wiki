@@ -55,3 +55,23 @@ Linux: https://nightly.link/987123879113/pcsx2/workflows/linux-workflow/master?s
 
 ## Video
 - Go to Config > Graphics Settings > select "Software" as the renderer. The "Software" renderer offers less graphical glitching at the cost of performance. Some games such as GFDM series are known to have graphical glitching with non-software renderers.
+
+## Network
+Python 2 games will give network errors if using a machine IP address other than 10.1.x.x. For example, if you used 192.168.x.x then it'll error. This is a limitation built into the game's code and not an emulator issue. You will run into the same issues on real hardware. You can reconfigure your router to use 10.1.x.x instead of 192.168.x.x or you can grab a spare router specifically for Python 2 games.
+
+Ask your online game server provider how to set up specifically. More generally, you can override domain IPs using PCSX2's built in hostname redirection code, `inis/DEV9Hosts.ini`. You must configure PCSX2's network settings to use the `192.0.2.1` as the DNS server for the redirected hostnames to work.
+
+An example `DEV9Hosts.ini` looks like this:
+```ini
+[Host0]
+Url=www.example.com
+Desc=Set DNS to 192.0.2.1 to use this host list
+Address=0.0.0.0
+Enabled=disabled
+
+[Host1]
+Url=www.example.com
+Desc=Set DNS to 192.0.2.1 to use this host list
+Address=0.0.0.0
+Enabled=disabled
+```
