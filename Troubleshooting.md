@@ -4,6 +4,8 @@ If you are stuck on a black screen after the PS2 intro chime then you either lac
 ## Stuck on black screen after PS2 boot sequence
 If you are stuck on a black screen after the entire PS2 boot sequence has completed, then try enabling the "OPH Flag hack" by going to Config > General Settings > Game Fixes > uncheck "Presets" at the bottom > check "Enable manual game fixes" and then finally check "OPH Flag hack". You will need to restart the game for this to work.
 
+The current build of this fork should automatically enable the "OPH Flag hack" setting when you boot a Python 2 game because the network initialization part of the bootloader is broken without it.
+
 ## Video cut off around edges
 Try enabling the 31khz setting in Python2.ini for your specific game. 
 
