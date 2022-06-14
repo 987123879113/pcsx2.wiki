@@ -70,8 +70,8 @@ Address=0.0.0.0
 Enabled=disabled
 
 [Host1]
-Url=www.example.com
-Desc=Set DNS to 192.0.2.1 to use this host list
+Url=www.example2.com
+Desc=
 Address=0.0.0.0
 Enabled=disabled
 ```
