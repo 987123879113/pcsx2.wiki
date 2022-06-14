@@ -1,12 +1,14 @@
 Follow these instructions to the letter and you should be able to get Python 2 games working.
 
+# Required Setup
+
 - Download the latest build or compile from source code.
 Windows: https://nightly.link/987123879113/pcsx2/workflows/windows-workflow/master?status=completed
 Linux: https://nightly.link/987123879113/pcsx2/workflows/linux-workflow/master?status=completed
 
 - Place the SCPH-50000 BIOS in the `bios` folder. **You must use SCPH-50000 BIOS**. The exact file used on real hardware has the SHA-1 hash of `0ea98a25a32145dda514de2f0d4bfbbd806bd00c` and can be found in MAME's `ps2.zip` ROMs under the filename `ps2-0190j-20030822.bin`. If you use any other BIOS files then you will potentially run into issues and is not a supported configuration for this fork.
 
-- Place `civ.bin` (SHA-1: `5354987f01d9d5e1390ef9946342d1ecad6211b1`), `cks.bin` (SHA-1: `a793f867b0325e67982ba8e53f659480c1f512bb`), `eks.bin` (SHA-1: `5a3a3ac6f03cf100ef6e8bc92d22e91ec14e27cf`), `kek.bin` (SHA-1: `77227dbaaea1042f5972e65a56d2234024e8eff8`) into `bios` folder. You are responsible for acquiring these files on your own.
+- Place `civ.bin` (SHA-1: `5354987f01d9d5e1390ef9946342d1ecad6211b1`), `cks.bin` (SHA-1: `a793f867b0325e67982ba8e53f659480c1f512bb`), `eks.bin` (SHA-1: `5a3a3ac6f03cf100ef6e8bc92d22e91ec14e27cf`), `kek.bin` (SHA-1: `77227dbaaea1042f5972e65a56d2234024e8eff8`) into `bios` folder. You are responsible for acquiring these files on your own. Information about the keys can be found over at the PS2 Dev Wiki.
 
 - Create a new file in the `inis` folder named `Python2.ini`. See the [Python2.ini Example Configuration](https://github.com/987123879113/pcsx2/wiki/Python2.ini-Example-Configuration) page for an up-to-date example Python2.ini configuration.
 
@@ -34,3 +36,20 @@ Linux: https://nightly.link/987123879113/pcsx2/workflows/linux-workflow/master?s
         - Oneshots are useful for keys that should stop triggering as soon as they are "pressed" instead of being held. Any bound key can be configured as a oneshot by select a keybind on the right and then pressing the "Toggle Oneshot" button down below. The "Oneshot" column will toggle between ON/OFF depending on oneshot status. Some keybinds such as Drummania drum pads are set to oneshot by default because the drum pads can't be held down.
 
 - Go to System > select "Boot BIOS" to launch the Python 2 game you selected through the device API configuration menu.
+
+
+# Recommended Configuration
+
+## Input latency
+- Go to Config > General Settings > GS > set `Vsyncs in MTGS Queue` to 0 can help reduce latency input slightly.
+
+## Audio
+- Go to Config > Audio Settings > select "Cubeb" as the output module.
+    - Windows...
+        - Press the "Configure..." button and then select "WASAPI" backend.
+    - Linux... (maybe MacOS too?)
+        - Select available backend that gives your system the lowest audio latency.
+- Adjust the latency slider as low as your system will allow. Start with the smallest value and increase slightly if audio is distorted or crackling.
+
+## Video
+- Go to Config > Graphics Settings > select "Software" as the renderer. The "Software" renderer offers less graphical glitching at the cost of performance. Some games such as GFDM series are known to have graphical glitching with non-software renderers.
