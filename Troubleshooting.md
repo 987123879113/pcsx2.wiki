@@ -17,3 +17,10 @@ Use the correct SCPH-50000 BIOS. Ensure that "Hard Disk Drive" is enabled in Con
 
 ## Boot sequence is slow
 Press F4 to toggle the frame limit, or press tab to toggle the turbo mode. Press same key again to go back to normal speed.
+
+## Drive images are too large! Can I compress them?
+PCSX2 natively does not support compression of HDD images. HDD images are not CD/DVD images so the various ways to compress CD/DVD images for PCSX2 do not work for HDDs.
+
+The only option available for compressing the HDD images is to use your filesystem's compression functionality. For Windows, you will most likely be able to use the NTFS compression option. Right click the drive image > open Properties > click the Advanced button toward the bottom next to Attributes > then check the "Compress contents to save disk space" option and apply the setting. It will take a while to compress the image but in some cases you can go from 40gb down to a ~2gb in extreme cases. Other games will go from 40gb down to ~15gb. Note that using NTFS compression may result in hiccups during boot while it's trying to initially open the HDD so this is not a 100% transparent method.
+
+Warning: DO NOT USE `compact` TOOL TO DO THIS! In my experience with trying to use other tools to compress the images, PCSX2 just outright hard locks after the initial boot logo when it tries to start reading the HDD image.
