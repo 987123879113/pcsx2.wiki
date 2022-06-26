@@ -4,9 +4,7 @@ PCSX2 Qt is not supported yet as it does not support USB device emulation yet. A
 
 # Required Setup
 
-1. Download the latest build or compile from source code.  
-Windows: https://nightly.link/987123879113/pcsx2/workflows/windows-workflow/master?status=completed  
-Linux: https://nightly.link/987123879113/pcsx2/workflows/linux-workflow/master?status=completed
+1. Download the latest build or compile from source code. See: https://github.com/987123879113/pcsx2/wiki#builds
 
 2. Place the SCPH-50000 BIOS in the `bios` folder. **You must use SCPH-50000 BIOS**. The exact BIOS used on real hardware can be found in MAME's `ps2.zip` ROMs under the filename `ps2-0190j-20030822.bin` (SHA-1: `0ea98a25a32145dda514de2f0d4bfbbd806bd00c`). If you use any other BIOS files then you will potentially run into issues and is not a supported configuration for this fork.
 
