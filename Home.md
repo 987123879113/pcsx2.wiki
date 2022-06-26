@@ -25,9 +25,9 @@ The following is a list of all known games supported by the Python 2 platform, i
 ## Builds
 Latest builds can be downloaded thanks to nightly.link:
 
-Windows: https://nightly.link/987123879113/pcsx2/workflows/windows-workflow/master?status=completed
+Windows: https://nightly.link/987123879113/pcsx2/workflows/windows_build_matrix/master?status=completed
 
-Linux: https://nightly.link/987123879113/pcsx2/workflows/linux-workflow/master?status=completed
+Linux: https://nightly.link/987123879113/pcsx2/workflows/linux_build_matrix/master?status=completed
 
 The above builds are automatically created through Github Actions whenever code is pushed to the repository, so it should always be the latest version when downloaded through these links.
 
