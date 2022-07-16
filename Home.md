@@ -7,7 +7,7 @@ The following is a list of all known games supported by the Python 2 platform, i
 
 | Game Title  | Status    | Notes |
 |-------------|-----------|-------|
-| Dance 86.4 Funky Radio Station | Untested | I/O unimplemented until a dump is found. |
+| Dance 86.4 Funky Radio Station | Supported |       |
 | Dance Dance Revolution SuperNOVA | Supported |       |
 | Dance Dance Revolution SuperNOVA 2 | Supported |       |
 | Drummania V | Supported |       |
