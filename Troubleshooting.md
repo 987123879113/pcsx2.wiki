@@ -6,6 +6,9 @@ If you are stuck on a black screen after the entire PS2 boot sequence has comple
 
 The current build of this fork should automatically enable the "OPH Flag hack" setting when you boot a Python 2 game because the network initialization part of the bootloader is broken without it.
 
+## Stuck on blue screen that says "Initializing Network"/ネットワークを初期化しています
+Set your network adapter type settings in PCSX2. Python 2 games require a valid network configuration to boot.
+
 ## Video cut off around edges
 Try enabling the 31khz setting in Python2.ini for your specific game. 
 
