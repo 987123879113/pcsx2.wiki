@@ -16,7 +16,7 @@ PCSX2 Qt is not supported yet as it does not support USB device emulation yet. A
 
 6. Go to CDVD > select "No Disc".
 
-7. Go to Config > Network and HDD Settings > Enable "Ethernet". Select an Ethernet device type (bridged should work but may depend on your settings). Select the appropriate Ethernet device to share an internet connection with. Configure other Ethernet settings as required for your network if necessary.
+7. Go to Config > Network and HDD Settings > Enable "Ethernet". Select an Ethernet device type (bridged should work but may depend on your settings). Select the appropriate Ethernet device to share an internet connection with. Configure other Ethernet settings as required for your network if necessary. If you do not see any options here then install PCAP and/or run as administrator (if you are using Windows).
 
 8. Go to Config > Network and HDD Settings > Enable "Hard Disk Drive". You are not required to select an HDD file or HDD size and can leave the settings as-is. The settings will automatically be changed in the background when a game is loaded so you do not need to point it at a game HDD image right now.
 
