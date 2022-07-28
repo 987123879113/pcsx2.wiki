@@ -12,11 +12,9 @@ The following is a list of all known games supported by the Python 2 platform, i
 | Dance Dance Revolution SuperNOVA 2 | Supported |       |
 | Drummania V | Supported |       |
 | Drummania V2 | Supported |       |
-| Drummania V2 1.01 | Supported |       |
 | Drummania V3 | Supported |       |
 | Guitar Freaks V | Supported |       |
 | Guitar Freaks V2 | Supported |       |
-| Guitar Freaks V2 1.01 | Supported |       |
 | Guitar Freaks V3 | Supported |       |
 | Thrill Drive 3 | Supported |       |
 | Toy's March | Supported |       |
