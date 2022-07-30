@@ -34,3 +34,4 @@ The above builds are automatically created through Github Actions whenever code 
 - balika011's MG support PR (https://github.com/PCSX2/pcsx2/pull/4274 and https://github.com/PCSX2/pcsx2/issues/5092#issuecomment-986187643)
 - libusb (https://github.com/libusb/libusb)
 - libmmmagic
+- btools integration thanks to @DinsFire64 (https://github.com/987123879113/pcsx2/pull/1)
