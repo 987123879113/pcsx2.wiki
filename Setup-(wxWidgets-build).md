@@ -6,7 +6,14 @@ Follow these instructions to the letter and you should be able to get Python 2 g
 
 2. Place the SCPH-50000 BIOS in the `bios` folder. **You must use SCPH-50000 BIOS**. The exact BIOS used on real hardware can be found in MAME's `ps2.zip` ROMs under the filename `ps2-0190j-20030822.bin` (SHA-1: `0ea98a25a32145dda514de2f0d4bfbbd806bd00c`). If you use any other BIOS files then you will potentially run into issues and is not a supported configuration for this fork.
 
-3. Place `civ.bin` (SHA-1: `5354987f01d9d5e1390ef9946342d1ecad6211b1`), `cks.bin` (SHA-1: `a793f867b0325e67982ba8e53f659480c1f512bb`), `eks.bin` (SHA-1: `5a3a3ac6f03cf100ef6e8bc92d22e91ec14e27cf`), `kek.bin` (SHA-1: `77227dbaaea1042f5972e65a56d2234024e8eff8`) into `bios` folder. You are responsible for acquiring these files on your own. Information about the keys can be found over at the PS2 Dev Wiki.
+3. Place the required MagicGate key files into the `bios` folder. You are responsible for acquiring these files on your own. Information about the keys can be found over at the PS2 Dev Wiki.
+
+| Filename | SHA-1 Hash |
+| ------------- | ------------- |
+| civ.bin | 5354987f01d9d5e1390ef9946342d1ecad6211b1  |
+| cks.bin | a793f867b0325e67982ba8e53f659480c1f512bb  |
+| eks.bin | 5a3a3ac6f03cf100ef6e8bc92d22e91ec14e27cf  |
+| kek.bin | 77227dbaaea1042f5972e65a56d2234024e8eff8  |
 
 4. Create a new file in the `inis` folder named `Python2.ini`. See the [Python2.ini Example Configuration](https://github.com/987123879113/pcsx2/wiki/Python2.ini-Example-Configuration) page for an up-to-date example Python2.ini configuration.
 
