@@ -17,7 +17,7 @@ Follow these instructions to the letter and you should be able to get Python 2 g
 
 4. You must create a new `.py2` file for every game you wish to add to add to the game list in PCSX2 Qt. See the [PY2 Game Entry File Example](https://github.com/987123879113/pcsx2/wiki/PY2-Game-Entry-File-Example) page for an up-to-date example of a .py2 file.
 
-5. Go to Settings > Network & HDD. Enable Ethernet and select a valid Ethernet device type and Ethernet device. Configure other settings as required here.
+5. Go to Settings > Network & HDD. Enable Ethernet and select a valid Ethernet device type and Ethernet device. Configure other settings as required here. If you are unsure what Ethernet device type to select, you can probably just select "Sockets" for device type and then "Auto" for device.
 
 5. Go to Settings > Add Game Directory for each folder containing a .py2 file you wish to add to the game list. If done successfully, you should see the game entry appear on the game list.
 
