@@ -1,7 +1,5 @@
 Follow these instructions to the letter and you should be able to get Python 2 games working.
 
-PCSX2 Qt is not supported yet as it does not support USB device emulation yet. A separate guide for the Qt build will be made in the future when it's possible to play Python 2 games in PCSX2 Qt.
-
 # Required Setup
 
 1. Download the latest build or compile from source code. See: https://github.com/987123879113/pcsx2/wiki#builds
