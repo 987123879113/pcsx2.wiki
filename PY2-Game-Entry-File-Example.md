@@ -4,9 +4,9 @@ Example of relative paths:
 ```
 Assuming your game.py2 file is in the folder "C:\\path\\to\\gamedata\\game.py2"
 
-game.raw -> expands to C:\\path\\to\\gamedata\\game.raw
-..\\game.raw -> expands to C:\\path\\to\\game.raw
-hdd\\game.raw  -> expands to C:\\path\\to\\gamedata\\hdd\\game.raw
+game.raw -> file is expected to be at C:\\path\\to\\gamedata\\game.raw
+..\\game.raw -> file is expected to be at C:\\path\\to\\game.raw
+hdd\\game.raw  -> efile is expected to be at C:\\path\\to\\gamedata\\hdd\\game.raw
 ```
 
 Example of absolute path:
