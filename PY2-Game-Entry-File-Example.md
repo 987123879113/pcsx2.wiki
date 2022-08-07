@@ -2,7 +2,7 @@ You can use relative paths for any field that takes a file path. The relative pa
 
 Example of relative paths:
 ```
-Assuming your game.py2 file is in the folder "C:\\path\\to\\gamedata\\game.py2"
+Assuming your game.py2 file is located at "C:\\path\\to\\gamedata\\game.py2"
 
 game.raw -> file is expected to be at C:\\path\\to\\gamedata\\game.raw
 ..\\game.raw -> file is expected to be at C:\\path\\to\\game.raw
