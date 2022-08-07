@@ -70,10 +70,10 @@ Force31kHz=0
 Player1Card=card1.txt
 Player2Card=card2.txt
 
-; Manually set a unique ID number to the game as the CRC value.
-; If this is not manually set then random number will be generated every time the file is added to the game list.
+; (RECOMMENDED) Manually set a unique ID number to the game as the CRC value.
+; If this is not manually set then random number will be generated every time the file is added to the game list, resulting in a new gamesettings .ini to be created for the game each time it's newly imported so settings may not be shared as expected.
 ; WARNING: If you manually set this value then please make sure that the unique ID does not clash with any other game entries or else there may be bugs with game settings.
-; UniqueId=12345 
+UniqueId=12345 
 
 ; Manually set the region on the game list when imported
 ; Optional, will default to "NTSC-J".
