@@ -9,7 +9,7 @@ Windows: https://nightly.link/987123879113/pcsx2/workflows/windows_build_matrix/
 
 Linux: https://nightly.link/987123879113/pcsx2/workflows/linux_build_matrix/master?status=completed
 
-MacOS: https://nightly.link/987123879113/pcsx2/workflows/macos_build_matrix/master/PCSX2-macos-Qt-sha%5B82397e0%5D
+MacOS: https://nightly.link/987123879113/pcsx2/workflows/macos_build_matrix/master?status=completed
 
 The above builds are automatically created through Github Actions whenever code is pushed to the repository, so it should always be the latest version when downloaded through these links.
 
