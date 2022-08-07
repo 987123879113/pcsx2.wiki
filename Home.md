@@ -2,6 +2,17 @@ This is a fork of PCSX2 that implements a USB Python 2 I/O device to allow for P
 
 This fork only applies for Python 2 games. This does not and will never support Python 1 (entirely separate from Python 2) or System 246/256 games as those would require much more work than a simple USB device to make work. The MG code being used in this fork also does not support memory card MG encryption stuff properly (the memory card dongles used for Python 1 and System 246/256) so those platforms aren't really any closer to working compared to before.
 
+## Builds
+Latest builds can be downloaded thanks to nightly.link:
+
+Windows: https://nightly.link/987123879113/pcsx2/workflows/windows_build_matrix/master?status=completed
+
+Linux: https://nightly.link/987123879113/pcsx2/workflows/linux_build_matrix/master?status=completed
+
+MacOS: https://nightly.link/987123879113/pcsx2/workflows/macos_build_matrix/master/PCSX2-macos-Qt-sha%5B82397e0%5D
+
+The above builds are automatically created through Github Actions whenever code is pushed to the repository, so it should always be the latest version when downloaded through these links.
+
 ## Supported games
 The following is a list of all known games supported by the Python 2 platform, including undumped games. If a game is not on this list then it most likely is not a Python 2 game!
 
@@ -19,15 +30,6 @@ The following is a list of all known games supported by the Python 2 platform, i
 | Thrill Drive 3 | Supported |       |
 | Toy's March | Supported |       |
 | Toy's March 2 | Supported |       |
-
-## Builds
-Latest builds can be downloaded thanks to nightly.link:
-
-Windows: https://nightly.link/987123879113/pcsx2/workflows/windows_build_matrix/master?status=completed
-
-Linux: https://nightly.link/987123879113/pcsx2/workflows/linux_build_matrix/master?status=completed
-
-The above builds are automatically created through Github Actions whenever code is pushed to the repository, so it should always be the latest version when downloaded through these links.
 
 ## Credits
 - PCSX2 (https://github.com/PCSX2/pcsx2/)
