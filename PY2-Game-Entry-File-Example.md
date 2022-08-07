@@ -1,5 +1,20 @@
-You can use relative paths for any field that takes a file path. The relative path will be expanded to an absolute path where the referenced files are expected to be in the same folder as the .py2 file.
+You can use relative paths for any field that takes a file path. The relative path will be expanded to an absolute path where the referenced files are expected to be in the same folder as the .py2 file. Relative paths are preferred unless absolute paths are necessary.
 
+Example of relative paths:
+```
+Assuming your game.py2 file is in the folder "C:\\path\\to\\gamedata\\game.py2"
+
+game.raw -> expands to C:\\path\\to\\gamedata\\game.raw
+..\\game.raw -> expands to C:\\path\\to\\game.raw
+hdd\\game.raw  -> expands to C:\\path\\to\\gamedata\\hdd\\game.raw
+```
+
+Example of absolute path:
+```
+C:\\path\\to\\gamedata\\game.raw
+```
+
+## PY2 template
 ```
 [Game]
 ; Friendly name to display in the game list
@@ -7,20 +22,20 @@ Name=Game Title
 
 ; Path to HDD image file.
 ; Note: For Windows you must use \\ instead of just \ for file paths or it WILL NOT WORK.
-HddImagePath=C:\\Python2\\game1.raw
+HddImagePath=game1.raw
 
 ; HDD ID corresponding to the HDD image (required for unpatched drives)
-HddIdPath=C:\\Python2\\game1_HDD_ID.BIN
+HddIdPath=game1_HDD_ID.BIN
 
 ; ILINK ID corresponding to the HDD image (required for unpatched drives)
-IlinkIdPath=C:\\Python2\\game1_ILINK_ID.BIN
+IlinkIdPath=game1_ILINK_ID.BIN
 
 ; Black and white dongle files (required for unpatched games)
 ; Format of binary dongle file is:
 ; 8 bytes - serial ID
 ; 32 bytes - encrypted dongle payload
-DongleBlackPath=C:\\Python2\\game1_dongle_black.bin
-DongleWhitePath=C:\\Python2\\game1_dongle_white.bin
+DongleBlackPath=game1_dongle_black.bin
+DongleWhitePath=game1_dongle_white.bin
 
 ; Input types
 ; 0 = Drummania
