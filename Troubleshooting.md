@@ -11,6 +11,7 @@ Set your network adapter type settings in PCSX2. Python 2 games require a valid 
 
 ## Video cut off around edges
 wxWidgets: Config > Graphics Settings > DISABLE "Screen Offsets" and ENABLE "Show Overscan".
+
 Qt: Settings > Graphics > DISABLE "Screen Offsets" and ENABLE "Show Overscan". You could optionally set this per-game by right clicking the game entry on the game list, going to properties, and modifying the graphics settings there.
 
 If that still doesn't work you can try enabling the 31khz setting in Python2.ini for your specific game (note this glitches GFDM and Toy's March video display, which is hardware accurate).
