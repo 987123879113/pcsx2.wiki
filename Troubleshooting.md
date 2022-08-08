@@ -10,7 +10,10 @@ The current build of this fork should automatically enable the "OPH Flag hack" s
 Set your network adapter type settings in PCSX2. Python 2 games require a valid network configuration to boot.
 
 ## Video cut off around edges
-Try enabling the 31khz setting in Python2.ini for your specific game. 
+wxWidgets: Config > Graphics Settings > DISABLE "Screen Offsets" and ENABLE "Show Overscan".
+Qt: Settings > Graphics > DISABLE "Screen Offsets" and ENABLE "Show Overscan". You could optionally set this per-game by right clicking the game entry on the game list, going to properties, and modifying the graphics settings there.
+
+If that still doesn't work you can try enabling the 31khz setting in Python2.ini for your specific game (note this glitches GFDM and Toy's March video display, which is hardware accurate).
 
 ## Graphical glitches
 Use the "Software" video renderer. If you are using the "Software" video renderer then you're out of luck.
