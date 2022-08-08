@@ -40,7 +40,9 @@ Follow these instructions to the letter and you should be able to get Python 2 g
         - To delete a keybind, press the bound key on the right and then press "Unbind" down below. You can select multiple inputs using ctrl+left click or shift+left click.
         - Oneshots are useful for keys that should stop triggering as soon as they are "pressed" instead of being held. Any bound key can be configured as a oneshot by select a keybind on the right and then pressing the "Toggle Oneshot" button down below. The "Oneshot" column will toggle between ON/OFF depending on oneshot status. Some keybinds such as Drummania drum pads are set to oneshot by default because the drum pads can't be held down.
 
-11. Go to System > select "Boot BIOS" to launch the Python 2 game you selected through the device API configuration menu.
+11. Go to Config > Graphics Settings > DISABLE "Screen Offsets" and ENABLE "Show Overscan" to fix bottom of the screen being cut off when `Force31kHz` is disabled.
+
+12. Go to System > select "Boot BIOS" to launch the Python 2 game you selected through the device API configuration menu.
 
 
 # Recommended Configuration
