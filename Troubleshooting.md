@@ -34,3 +34,12 @@ PCSX2 natively does not support compression of HDD images. HDD images are not CD
 The only option available for compressing the HDD images is to use your filesystem's compression functionality. For Windows, you will most likely be able to use the NTFS compression option. Right click the drive image > open Properties > click the Advanced button toward the bottom next to Attributes > then check the "Compress contents to save disk space" option and apply the setting. It will take a while to compress the image but in some cases you can go from 40gb down to a ~2gb in extreme cases. Other games will go from 40gb down to ~15gb. Note that using NTFS compression may result in hiccups during boot while it's trying to initially open the HDD so this is not a 100% transparent method.
 
 Warning: DO NOT USE `compact` TOOL TO DO THIS! In my experience with trying to use other tools to compress the images, PCSX2 just outright hard locks after the initial boot logo when it tries to start reading the HDD image.
+
+## (Qt only) Can't map controller button(s)
+If you are using a non-standard/custom or not so well known controller then you may run into controller mapping issues. Download the SDL2 Gamepad Tool to generate a new controller mapping for your specific controller. Select the gamepad you wish to map and then press "Create A New Mapping" and follow the prompts to make a mapping between your physical controller and SDL2's internal controller. 
+
+Once you've finished mapping the controller, you should see a string in the console or text window on the program that says something like `03000000305700003780000001010000,SIGMA 9000TB,a:b0,b:b1,x:b2,y:b3,leftshoulder:b4,dpup:h0.4,dpdown:h0.1,dpleft:h0.0,platform:Linux,`. Copy/paste this entire string, from the first `0` to the last `,`, and paste it into the `resources/game_controller_db.txt` file in your PCSX2 folder. Restart PCSX2 and your controller should be working now if you mapped it correctly.
+
+Please note that this file gets overwritten when you update PCSX2 so you should be careful when updating.
+
+SDL2 Gamepad Tool: https://www.generalarcade.com/gamepadtool/
