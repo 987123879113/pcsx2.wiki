@@ -43,3 +43,5 @@ Once you've finished mapping the controller, you should see a string in the cons
 Please note that this file gets overwritten when you update PCSX2 so you should be careful when updating.
 
 SDL2 Gamepad Tool: https://www.generalarcade.com/gamepadtool/
+
+If your controller is a real controller and not a custom controller you made, I would suggest submitting the new mapping to SDL_GameControllerDB as it will be automatically pulled into PCSX2 upstream and would be helpful for everyone. https://github.com/gabomdq/SDL_GameControllerDB
