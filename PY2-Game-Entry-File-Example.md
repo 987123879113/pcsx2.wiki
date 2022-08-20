@@ -28,12 +28,20 @@ HddImagePath=game1.raw
 HddIdPath=game1_HDD_ID.BIN
 
 ; ILINK ID corresponding to the HDD image (required for unpatched drives)
+; You can also specify an NVM/NVRAM dump here (ps2_nvram, MC_NVRAM.BIN, etc) and it will read the ILINK ID out of that.
 IlinkIdPath=game1_ILINK_ID.BIN
 
 ; Black and white dongle files (required for unpatched games)
 ; Format of binary dongle file is:
+: (Old format)
 ; 8 bytes - serial ID
 ; 32 bytes - encrypted dongle payload
+;
+; OR
+;
+; (MAME format)
+; 32 bytes - encrypted dongle payload
+; 8 bytes - serial ID
 DongleBlackPath=game1_dongle_black.bin
 DongleWhitePath=game1_dongle_white.bin
 
