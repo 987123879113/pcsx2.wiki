@@ -45,3 +45,10 @@ Please note that this file gets overwritten when you update PCSX2 so you should 
 SDL2 Gamepad Tool: https://www.generalarcade.com/gamepadtool/
 
 If your controller is a real controller and not a custom controller you made, I would suggest submitting the new mapping to SDL_GameControllerDB as it will be automatically pulled into PCSX2 upstream and would be helpful for everyone. https://github.com/gabomdq/SDL_GameControllerDB
+
+## Dongle BAD: invalid CRC values
+If you are getting the "Dongle BAD: invalid CRC values" error message then it means you need to update your dongle files.
+
+All valid dongles will share some similar features. The serial for the dongles is a pre-determined format of `14 xx xx xx xx xx xx yy` where `14` is the family code of the dongle chip (DS2430), the xx values are the serial number, and the yy is the CRC value of the previous 7 bytes (the entire `14 xx xx xx xx xx xx` region). Additionally, the payload of the dongle that is read into the game has its own CRC value as the very last byte which is a checksum of the previous 31 bytes in the payload. If either of the CRC values for the serial OR the payload is invalid then the emulator will reject the dongle file as it's an invalid dongle dump. 
+
+Previous versions of the emulator allowed invalid dongles but with the inclusion of support for the MAME Python 2 ROMs, the code has been made more strict in order to accurately detect the ordering of the data within the dongle files.
