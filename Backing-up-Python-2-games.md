@@ -2,6 +2,8 @@ The data on the HDD is DNAS encrypted and is tied directly to the original HDD a
 
 You must provide your own dumps for use with this fork. The bare minimum required is a full raw HDD image of the HDD, a dump of the HDD ID from the exact HDD that the image was created for, and an ILINK ID dump from the exact PS2 that the HDD is tied to (can be dumped as a separate file or pulled from an NVRAM dump). An NVRAM dump is nice to have if possible but not required. If you somehow don't have an ILINK_ID.bin dump but do have an NVRAM/NVM dump, you can extract the ILINK_ID.bin data from the NVM file by copying 8 bytes from 0x1e0 into a new file named ILINK_ID.bin.
 
+(2022/08/29 update) It is possible, and for future proofing is recommended, to use the NVRAM dump in place of the ILINK ID because it contains a lot more information about the original hardware that may be useful in the future. It is possible to specify the NVRAM dump file in place of the ILINK ID in the `IlinkIdPath` path. The emulator will be able to detect that it's an NVRAM dump and parse it accordingly.
+
 #### HDD imaging
 For dumping the HDD image, you can use a tool such as `dd` (most standard Linux distributions include or have an easy way to install `dd`). For Windows I recommend `HDD Raw Copy Tool` (https://hddguru.com/software/HDD-Raw-Copy-Tool/). Anything that is able to make complete raw HDD dumps should work.
 
