@@ -5,7 +5,7 @@ You must provide your own dumps for use with this fork. The bare minimum require
 (2022/08/29 update) It is possible, and for future proofing is recommended, to use the NVRAM dump in place of the ILINK ID because it contains a lot more information about the original hardware that may be useful in the future. It is possible to specify the NVRAM dump file in place of the ILINK ID in the `IlinkIdPath` path. The emulator will be able to detect that it's an NVRAM dump and parse it accordingly.
 
 #### HDD imaging
-For dumping the HDD image, you can use a tool such as `dd` (most standard Linux distributions include or have an easy way to install `dd`). For Windows I recommend `HDD Raw Copy Tool` (https://hddguru.com/software/HDD-Raw-Copy-Tool/). Anything that is able to make complete raw HDD dumps should work.
+For dumping the HDD image, you can use a tool such as `dd` (most standard Linux distributions include or have an easy way to install `dd`). For Windows I recommend `HDD Raw Copy Tool` (https://hddguru.com/software/HDD-Raw-Copy-Tool/). Anything that is able to make complete raw HDD dumps should work. If your HDD is giving sector errors when dumping then it is worth trying to dump the HDD using settings to ignore bad sectors, especially if the errors are in the latter half of the HDD which may not even corrupt the game data at all. The files on the HDD can be verified using the allfiles.lst that exists for all installed partitions.
 
 #### BIOS/ILINK/NVRAM dumping
 The following tools must be run on the PS2 directly using an exploit. You can use a standard FreeMcBoot memory card to boot these, or put the tools on a USB thumb stick and launch them using the FreeMcBoot memory card.
