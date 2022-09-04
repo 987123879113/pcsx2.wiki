@@ -12,9 +12,11 @@ The following tools must be run on the PS2 directly using an exploit. You can us
 - PS2 BIOS dumper (https://pcsx2.net/download/releases/tools/category/9-tools.html) can be used to make a PS2 BIOS dump + NVRAM dump from the PS2.
 - id dumper (https://www.psx-place.com/threads/id-dumper-by-krhacken-dump-ps2-ilink-ids.11380/) can be used to dump the HDD_ID.bin, ILINK_ID.bin, and MC_NVRAM.bin (same as the .NVM files output by PS2 BIOS dumper).
     - Note: Requires the dev9.irx, atad.irx and hdd.irx files for HDD ID to be dumped (not included)
+- ps2ident (https://github.com/ps2homebrew/PS2Ident) can dump the required BIOS + NVRAM (will be named "SCPH-50000_NVM.bin").
+- biosdrain (https://github.com/F0bes/biosdrain) is based on ps2ident and should be able to do the same.
 
 #### HDD ID dumping
-There are two methods for dumping the HDD ID required for decrypting the contents of the HDD. The first is to run the id dumper tool with the HDD inserted into a PS2 that is not the original PS2, or optionally by switching out the network adapter using the original arcade PS2. This is required to stop the PS2 from priority booting from the HDD before it can launch the dumper tools. This requires extra hardware that may not be on hand.
+There are two methods for dumping the HDD ID required for decrypting the contents of the HDD. The first is to run the id dumper tool with the HDD inserted into a PS2 that is not the original PS2, or optionally by switching out the network adapter using the original arcade PS2. This is required to stop the PS2 from priority booting from the HDD before it can launch the dumper tools. This requires extra hardware that may not be on hand. Some people have reported being able to boot from a memory card while the HDD is still inserted but I personally have not been able to reproduce that.
 
 The easier and safer method requires either connecting the HDD directly to a PC using a physical IDE connection (without a USB adapter), or an IDE to USB adapter that has a supported chipset that can be used for ATA passthrough to issue raw ATA commands.
 
