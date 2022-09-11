@@ -1,3 +1,5 @@
+Note: The Qt build is recommended unless you have very specific needs! To figure out which version you should use, read the [setup](https://github.com/987123879113/pcsx2/wiki/Setup) page.
+
 Follow these instructions to the letter and you should be able to get Python 2 games working.
 
 # Required Setup
