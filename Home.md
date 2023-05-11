@@ -13,6 +13,9 @@ MacOS: https://nightly.link/987123879113/pcsx2/workflows/macos_build_matrix/mast
 
 The above builds are automatically created through Github Actions whenever code is pushed to the repository, so it should always be the latest version when downloaded through these links.
 
+If the above links are expired, you can download the last checkpoint release from the releases tab.
+https://github.com/987123879113/pcsx2/releases/
+
 ## Supported games
 The following is a list of all known games supported by the Python 2 platform, including undumped games. If a game is not on this list then it most likely is not a Python 2 game!
 
