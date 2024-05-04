@@ -3,18 +3,7 @@ This is a fork of PCSX2 that implements a USB Python 2 I/O device to allow for P
 This fork only applies for Python 2 games. This does not and will never support Python 1 (entirely separate from Python 2) or System 246/256 games as those would require much more work than a simple USB device to make work. The MG code being used in this fork also does not support memory card MG encryption stuff properly (the memory card dongles used for Python 1 and System 246/256) so those platforms aren't really any closer to working compared to before.
 
 ## Builds
-Latest builds can be downloaded thanks to nightly.link:
-
-Windows: https://nightly.link/987123879113/pcsx2/workflows/windows_build_matrix/master?status=completed
-
-Linux: https://nightly.link/987123879113/pcsx2/workflows/linux_build_matrix/master?status=completed
-
-MacOS: https://nightly.link/987123879113/pcsx2/workflows/macos_build_matrix/master?status=completed
-
-The above builds are automatically created through Github Actions whenever code is pushed to the repository, so it should always be the latest version when downloaded through these links.
-
-If the above links are expired, you can download the last checkpoint release from the releases tab.
-https://github.com/987123879113/pcsx2/releases/
+Work on this fork has ended and no new releases will be made for the foreseeable future. You can grab the latest release from the releases page: https://github.com/987123879113/pcsx2/releases/
 
 ## Supported games
 The following is a list of all known games supported by the Python 2 platform, including undumped games. If a game is not on this list then it most likely is not a Python 2 game!
